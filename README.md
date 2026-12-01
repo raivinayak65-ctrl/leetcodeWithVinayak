@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0301-remove-invalid-parentheses) |
 | [0404-sum-of-left-leaves](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0404-sum-of-left-leaves) |
+| [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1971-find-if-path-exists-in-graph) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0404-sum-of-left-leaves) |
+| [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1971-find-if-path-exists-in-graph) |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1971-find-if-path-exists-in-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
