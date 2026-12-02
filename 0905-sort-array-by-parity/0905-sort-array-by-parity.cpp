@@ -6,7 +6,7 @@ public:
         {
             if((nums[i] % 2 != 0) && (nums[j] % 2 ==0))
             {
-                swap(nums[i++], nums[j--]);
+                swap(nums[i], nums[j]);
             }
             if(nums[i] % 2 == 0)
             {
