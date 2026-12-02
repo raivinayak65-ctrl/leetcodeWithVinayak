@@ -8,7 +8,7 @@ public:
     //     {
     //         if(vis[i] == false)
     //         {
-    //             fun(i,rooms, vis);
+    //             dfs(i,rooms, vis);
     //         }
     //     }
     // }
