@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0301-remove-invalid-parentheses) |
 | [0404-sum-of-left-leaves](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0404-sum-of-left-leaves) |
+| [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1254-number-of-closed-islands) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0404-sum-of-left-leaves) |
+| [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0965-univalued-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1254-number-of-closed-islands) |
@@ -349,12 +352,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1971-find-if-path-exists-in-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Prefix Sum
 |  |
@@ -372,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1019-next-greater-node-in-linked-list](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1019-next-greater-node-in-linked-list) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
