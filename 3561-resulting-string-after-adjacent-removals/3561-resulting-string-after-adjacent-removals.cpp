@@ -1,36 +1,25 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char>st;
+        string st = "";
 
         for(int i =0; i<s.length(); i++)
         {
             if (st.empty()) 
             {
-                st.push(s[i]);
+                st.push_back(s[i]);
                 continue;
             }
 
-            int gap = abs(st.top() - s[i]);
+            int gap = abs(st.back() - s[i]);
             if(gap == 25 || gap == 1)
             {
-                st.pop();
+                st.pop_back();
             }
             else{
-                st.push(s[i]);
+                st.push_back(s[i]);
             }
         }
-
-        
-        string ans = "";
-        while(!st.empty())
-        {
-            ans.push_back(st.top());
-            st.pop();
-        }
-        reverse(ans.begin(), ans.end());
-     
-        return ans;
-
+        return st;
     }
 };
