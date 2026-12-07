@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -361,11 +362,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1971-find-if-path-exists-in-graph) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Prefix Sum
 |  |
@@ -387,4 +390,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+## Topological Sort
+|  |
+| ------- |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 <!---LeetCode Topics End-->
