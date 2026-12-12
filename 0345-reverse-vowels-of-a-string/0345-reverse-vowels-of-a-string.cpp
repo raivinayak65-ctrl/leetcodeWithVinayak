@@ -1,29 +1,32 @@
 class Solution {
 public:
     string reverseVowels(string s) {
-        string str = "";
-        stack<char> st;
-        for(char ch :  s)
+        int i=0;
+        int j=s.length()-1;
+        while( i<j)
         {
-            char low = tolower(ch);
-            if(low == 'a' || low == 'e' || low == 'i' || low == 'o'|| low == 'u')
+            char ci = tolower(s[i]);
+            char cj = tolower(s[j]);
+           if(ci =='a'|| ci =='e'||ci =='i'||ci =='o' || ci=='u')  
+           {
+            if(cj =='a'||cj =='e' || cj =='i' ||cj =='o' ||cj =='u')  
             {
-                st.push(ch);
-            }
-        }
-        for(char ch :  s)
-        {
-            char low = tolower(ch);
-            if(low == 'a' || low == 'e' || low == 'i' || low == 'o'|| low == 'u')
-            {
-                str.push_back(st.top());
-                st.pop();
+            char ch=s[i];
+              s[i]=s[j];
+              s[j]=ch;
+              i++;
+              j--;
             }
             else
-            str.push_back(ch);
+            {
+             j--;
+            }
+           }
+           else
+           {
+            i++;
+           }
         }
-
-        return str;
-
+        return s;
     }
 };
