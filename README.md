@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3870-count-commas-in-range) |
 | [3886-sum-of-sortable-integers](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3886-sum-of-sortable-integers) |
+| [3945-digit-frequency-score](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3945-digit-frequency-score) |
 ## Simulation
 |  |
 | ------- |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3945-digit-frequency-score](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
 |  |
 | ------- |
