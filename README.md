@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3886-sum-of-sortable-integers) |
+| [3925-concatenate-array-with-reverse](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3925-concatenate-array-with-reverse) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Binary Search
 |  |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1688-count-of-matches-in-tournament](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1688-count-of-matches-in-tournament) |
 | [3498-reverse-degree-of-a-string](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3925-concatenate-array-with-reverse](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
