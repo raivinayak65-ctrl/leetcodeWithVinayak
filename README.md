@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1688-count-of-matches-in-tournament](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1688-count-of-matches-in-tournament) |
+| [2235-add-two-integers](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/2409-count-days-spent-together) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3658-gcd-of-odd-and-even-sums) |
