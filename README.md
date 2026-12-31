@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0061-rotate-list) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0148-sort-list) |
 | [0347-top-k-frequent-elements](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0347-top-k-frequent-elements) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0148-sort-list) |
 ## Greedy
 |  |
@@ -211,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -454,4 +458,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
