@@ -396,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
