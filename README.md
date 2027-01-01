@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0374-guess-number-higher-or-lower) |
@@ -453,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/raivinayak65-ctrl/leetcodeWithVinayak/tree/master/0374-guess-number-higher-or-lower) |
 ## Number Theory
 |  |
